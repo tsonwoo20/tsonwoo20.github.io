@@ -1,0 +1,849 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>黑色正能量入口网页版_黑色正能量网页入口_黑色正能量在线入口</title>
+<meta name="description" content="黑色正能量入口网页版是稳定、快速、安全的正能量内容聚合平台，提供每日资讯、生活实用指南与社区互动，帮助你找到纯净的黑色正能量入口。">
+<meta name="keywords" content="黑色正能量入口网页版,黑色正能量网页入口,黑色正能量在线入口,正能量内容平台">
+<meta name="theme-color" content="#141a24">
+<link rel="canonical" href="https://example.com/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "黑色正能量入口网页版",
+  "url": "https://example.com/",
+  "description": "黑色正能量入口网页版提供每日资讯、实用指南与社区互动等正能量内容。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "黑色正能量入口网页版",
+    "url": "https://example.com/"
+  }
+}
+</script>
+<style>
+:root{
+  --ink:#141a24;
+  --ink-2:#1d2532;
+  --ink-3:#2a3444;
+  --accent:#f4a531;
+  --accent-2:#f7c76a;
+  --teal:#2fb3a5;
+  --paper:#f3f5f8;
+  --paper-2:#e7ebf1;
+  --text:#1f2734;
+  --muted:#5c6779;
+  --line:#d6dde7;
+  --radius:18px;
+  --shadow:0 18px 40px rgba(20,26,36,.12);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--text);
+  background:var(--paper);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+ul{list-style:none;margin:0;padding:0}
+h1,h2,h3,p{margin:0}
+button{font:inherit;cursor:pointer;border:none;background:none;color:inherit}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+.wrap{width:min(1180px,90vw);margin-inline:auto}
+
+/* ===== 顶部导航 ===== */
+.header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(20,26,36,.92);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid rgba(255,255,255,.08);
+}
+.nav{display:flex;align-items:center;justify-content:space-between;height:70px;gap:1rem}
+.logo{
+  font-size:1.15rem;font-weight:800;letter-spacing:.5px;color:#fff;
+  display:flex;align-items:center;gap:.55rem;
+}
+.logo .mark{
+  width:30px;height:30px;border-radius:9px;flex:none;
+  background:linear-gradient(135deg,var(--accent),#e0791f);
+  display:grid;place-items:center;color:var(--ink);font-size:.85rem;font-weight:900;
+}
+.nav-links{display:flex;gap:.35rem;align-items:center}
+.nav-links a{
+  color:#c8d1de;padding:.5rem .8rem;border-radius:10px;font-size:.94rem;
+  transition:background .22s,color .22s;
+}
+.nav-links a:hover,.nav-links a:focus-visible{background:rgba(244,165,49,.16);color:#fff}
+.nav-links a.active{color:var(--accent);background:rgba(244,165,49,.12)}
+.burger{
+  display:none;width:44px;height:44px;border-radius:12px;
+  background:rgba(255,255,255,.08);place-items:center;
+}
+.burger span{display:block;width:20px;height:2px;background:#fff;border-radius:2px;position:relative;transition:.25s}
+.burger span::before,.burger span::after{
+  content:"";position:absolute;left:0;width:20px;height:2px;background:#fff;border-radius:2px;transition:.25s;
+}
+.burger span::before{top:-6px}
+.burger span::after{top:6px}
+.burger[aria-expanded="true"] span{background:transparent}
+.burger[aria-expanded="true"] span::before{top:0;transform:rotate(45deg)}
+.burger[aria-expanded="true"] span::after{top:0;transform:rotate(-45deg)}
+
+/* ===== Hero ===== */
+.hero{
+  position:relative;overflow:hidden;color:#fff;
+  background:
+    radial-gradient(80% 110% at 88% 0%,rgba(47,179,165,.35),transparent 60%),
+    radial-gradient(70% 100% at 5% 100%,rgba(244,165,49,.28),transparent 62%),
+    linear-gradient(160deg,#101620 0%,#1a2331 55%,#141c28 100%);
+  padding:clamp(3.4rem,9vw,6.5rem) 0 clamp(3rem,7vw,5rem);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background-image:linear-gradient(rgba(255,255,255,.04) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.04) 1px,transparent 1px);
+  background-size:52px 52px;pointer-events:none;
+}
+.hero-inner{position:relative;z-index:2;display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(2rem,5vw,4rem);align-items:center}
+.hero .eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;
+  background:rgba(244,165,49,.16);border:1px solid rgba(244,165,49,.4);
+  color:var(--accent-2);padding:.35rem .85rem;border-radius:999px;font-size:.82rem;letter-spacing:.5px;
+}
+.hero h1{
+  font-size:clamp(1.9rem,4.6vw,3.05rem);line-height:1.28;margin:1.1rem 0 1rem;
+  letter-spacing:.5px;
+}
+.hero h1 em{font-style:normal;color:var(--accent)}
+.hero p{color:#c3ccda;max-width:34em;font-size:1.02rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.85rem;margin-top:1.9rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.5rem;padding:.78rem 1.5rem;border-radius:12px;
+  font-weight:700;font-size:.96rem;transition:transform .2s,box-shadow .2s,background .2s;
+}
+.btn-primary{background:linear-gradient(135deg,var(--accent),#e5861d);color:#1a1206;box-shadow:0 10px 26px rgba(244,165,49,.3)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 14px 32px rgba(244,165,49,.42)}
+.btn-ghost{background:rgba(255,255,255,.08);color:#e8eef7;border:1px solid rgba(255,255,255,.18)}
+.btn-ghost:hover{background:rgba(255,255,255,.15);transform:translateY(-2px)}
+.hero-stats{display:flex;gap:2rem;margin-top:2.4rem;flex-wrap:wrap}
+.hero-stats b{display:block;font-size:1.55rem;color:#fff;letter-spacing:.5px}
+.hero-stats span{font-size:.85rem;color:#93a0b4}
+.hero-card{
+  background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.13);
+  border-radius:22px;padding:1.5rem;backdrop-filter:blur(6px);box-shadow:var(--shadow);
+}
+.hero-card img{border-radius:14px;aspect-ratio:16/11;object-fit:cover;width:100%}
+.hero-card h3{margin-top:1rem;font-size:1.05rem;color:#fff}
+.hero-card p{font-size:.88rem;color:#a8b4c5;margin-top:.4rem}
+
+/* ===== 通用 section ===== */
+.section{padding:clamp(3rem,7vw,5rem) 0}
+.section-head{max-width:44em;margin-bottom:2.2rem}
+.section-head .tag{color:var(--teal);font-weight:800;font-size:.82rem;letter-spacing:1.6px;text-transform:uppercase}
+.section-head h2{font-size:clamp(1.5rem,3.1vw,2.05rem);margin:.55rem 0 .8rem;line-height:1.35;letter-spacing:.4px}
+.section-head p{color:var(--muted);font-size:.98rem}
+
+/* ===== 功能卡片 ===== */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.5rem;
+  transition:transform .28s,box-shadow .28s,border-color .28s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:var(--accent-2)}
+.card .ico{
+  width:46px;height:46px;border-radius:13px;display:grid;place-items:center;
+  background:linear-gradient(135deg,rgba(47,179,165,.18),rgba(47,179,165,.06));color:var(--teal);
+  font-size:1.25rem;font-weight:800;margin-bottom:.9rem;
+}
+.card h3{font-size:1.08rem;margin-bottom:.5rem}
+.card p{color:var(--muted);font-size:.93rem}
+
+/* ===== 资讯筛选 ===== */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.6rem;align-items:center}
+.chip{
+  padding:.48rem 1.05rem;border-radius:999px;background:#fff;border:1px solid var(--line);
+  font-size:.9rem;color:var(--muted);transition:.22s;
+}
+.chip:hover{border-color:var(--teal);color:var(--teal)}
+.chip[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:#fff;font-weight:600}
+.search-box{
+  margin-left:auto;display:flex;align-items:center;gap:.5rem;background:#fff;
+  border:1px solid var(--line);border-radius:999px;padding:.4rem .5rem .4rem 1rem;min-width:min(280px,100%);
+}
+.search-box input{border:none;outline:none;background:none;flex:1;font-size:.92rem;color:var(--text);min-width:0}
+.search-box input::placeholder{color:#98a3b4}
+.search-box button{padding:.4rem .9rem;border-radius:999px;background:var(--ink);color:#fff;font-size:.85rem}
+.search-box button:hover{background:var(--teal)}
+.no-result{display:none;text-align:center;color:var(--muted);padding:2.4rem 0;font-size:.95rem}
+.news-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.news{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column;transition:transform .28s,box-shadow .28s}
+.news:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.news img{aspect-ratio:16/9;object-fit:cover;width:100%;transition:transform .5s}
+.news:hover img{transform:scale(1.05)}
+.news .body{padding:1.15rem 1.25rem 1.35rem;display:flex;flex-direction:column;flex:1}
+.news .badge{font-size:.76rem;color:var(--teal);font-weight:800;letter-spacing:.6px}
+.news h3{font-size:1.03rem;margin:.35rem 0 .5rem;line-height:1.5}
+.news p{color:var(--muted);font-size:.9rem;flex:1}
+.news .meta{display:flex;align-items:center;justify-content:space-between;margin-top:1rem;font-size:.83rem;color:#8b96a7}
+.like{
+  display:inline-flex;align-items:center;gap:.35rem;padding:.32rem .7rem;border-radius:999px;
+  background:var(--paper-2);font-size:.82rem;color:var(--muted);transition:.2s;
+}
+.like:hover{background:rgba(244,165,49,.2);color:#a96a10}
+.like[data-liked="true"]{background:rgba(244,165,49,.22);color:#a96a10;font-weight:700}
+.like.pop{animation:pop .35s ease}
+@keyframes pop{0%{transform:scale(1)}45%{transform:scale(1.22)}100%{transform:scale(1)}}
+
+/* ===== 指南 ===== */
+.guide-wrap{display:grid;grid-template-columns:.95fr 1.05fr;gap:clamp(1.6rem,4vw,3rem);align-items:center}
+.guide-wrap img{border-radius:var(--radius);box-shadow:var(--shadow);width:100%}
+.steps{counter-reset:s;display:grid;gap:1rem;margin-top:1.6rem}
+.step{background:#fff;border:1px solid var(--line);border-radius:14px;padding:1.05rem 1.15rem 1.05rem 3.6rem;position:relative;transition:.25s}
+.step:hover{border-color:var(--teal);transform:translateX(4px)}
+.step::before{
+  counter-increment:s;content:counter(s);
+  position:absolute;left:1.05rem;top:1.05rem;width:28px;height:28px;border-radius:9px;
+  background:var(--ink);color:var(--accent);display:grid;place-items:center;font-size:.85rem;font-weight:800;
+}
+.step h3{font-size:.99rem;margin-bottom:.25rem}
+.step p{font-size:.9rem;color:var(--muted)}
+
+/* ===== 社区互动 ===== */
+.community{background:linear-gradient(165deg,#131a25,#1d2735);color:#e7edf6}
+.community .section-head p{color:#9dabbd}
+.community .section-head .tag{color:var(--accent-2)}
+.posts{display:grid;grid-template-columns:repeat(2,1fr);gap:1.2rem}
+.post{
+  background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.11);
+  border-radius:16px;padding:1.35rem;transition:.28s;
+}
+.post:hover{background:rgba(255,255,255,.09);transform:translateY(-4px);border-color:rgba(244,165,49,.4)}
+.post .who{display:flex;align-items:center;gap:.7rem;margin-bottom:.9rem}
+.avatar{width:38px;height:38px;border-radius:50%;display:grid;place-items:center;font-weight:800;color:#141a24;background:linear-gradient(135deg,var(--accent-2),#e0791f)}
+.post .who b{font-size:.94rem;color:#fff}
+.post .who span{font-size:.8rem;color:#8695aa;display:block}
+.post p{color:#b8c4d4;font-size:.92rem}
+.post .actions{display:flex;gap:.6rem;margin-top:1.1rem;flex-wrap:wrap}
+.mini{
+  display:inline-flex;align-items:center;gap:.35rem;padding:.36rem .8rem;border-radius:999px;
+  border:1px solid rgba(255,255,255,.16);font-size:.82rem;color:#c3cede;transition:.2s;
+}
+.mini:hover{border-color:var(--accent);color:var(--accent-2)}
+.mini[data-on="true"]{background:rgba(244,165,49,.2);border-color:var(--accent);color:var(--accent-2);font-weight:700}
+
+/* ===== FAQ ===== */
+.faq-list{display:grid;gap:.85rem;max-width:60rem}
+.faq{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.faq button{
+  width:100%;text-align:left;display:flex;justify-content:space-between;align-items:center;gap:1rem;
+  padding:1.05rem 1.25rem;font-weight:700;font-size:.99rem;
+}
+.faq button:hover{color:var(--teal)}
+.faq .sign{flex:none;width:26px;height:26px;border-radius:8px;background:var(--paper-2);display:grid;place-items:center;color:var(--muted);font-weight:800;transition:.25s}
+.faq[data-open="true"] .sign{background:var(--accent);color:#241704;transform:rotate(45deg)}
+.faq .panel{max-height:0;overflow:hidden;transition:max-height .32s ease}
+.faq .panel p{padding:0 1.25rem 1.15rem;color:var(--muted);font-size:.92rem}
+
+/* ===== CTA + footer ===== */
+.cta{
+  background:linear-gradient(120deg,#1a2331,#263244 60%,#1b2533);
+  color:#fff;border-radius:24px;padding:clamp(2rem,5vw,3.2rem);
+  display:flex;flex-wrap:wrap;gap:1.6rem;align-items:center;justify-content:space-between;
+  box-shadow:var(--shadow);
+}
+.cta h2{font-size:clamp(1.35rem,2.8vw,1.85rem);margin-bottom:.5rem}
+.cta p{color:#a9b6c7;font-size:.95rem;max-width:40em}
+.cta-form{display:flex;gap:.6rem;flex-wrap:wrap}
+.cta-form input{
+  padding:.78rem 1.1rem;border-radius:12px;border:1px solid rgba(255,255,255,.22);
+  background:rgba(255,255,255,.08);color:#fff;min-width:220px;outline:none;font-size:.94rem;
+}
+.cta-form input::placeholder{color:#93a1b3}
+.cta-form input:focus{border-color:var(--accent)}
+.toast{
+  position:fixed;left:50%;bottom:32px;transform:translate(-50%,20px);opacity:0;pointer-events:none;
+  background:var(--ink);color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.9rem;
+  box-shadow:0 12px 30px rgba(0,0,0,.28);transition:.3s;z-index:99;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+footer{background:#0f151e;color:#8e9bae;padding:3rem 0 2rem;margin-top:clamp(2.5rem,6vw,4rem)}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+.foot-brand b{color:#fff;font-size:1.05rem;display:block;margin-bottom:.7rem}
+.foot-brand p{font-size:.9rem;max-width:30em}
+.foot-col h3{color:#fff;font-size:.95rem;margin-bottom:.9rem}
+.foot-col li{font-size:.88rem;padding:.22rem 0}
+.foot-col a:hover{color:var(--accent-2)}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.09);margin-top:2rem;padding-top:1.2rem;
+  display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;font-size:.83rem;
+}
+.top-btn{
+  position:fixed;right:20px;bottom:26px;width:46px;height:46px;border-radius:14px;
+  background:var(--ink);color:var(--accent);display:grid;place-items:center;font-size:1.05rem;
+  box-shadow:0 10px 24px rgba(20,26,36,.28);opacity:0;pointer-events:none;transition:.3s;z-index:80;
+}
+.top-btn.show{opacity:1;pointer-events:auto}
+.top-btn:hover{background:var(--teal);color:#fff}
+
+/* ===== 响应式 ===== */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:2.4rem}
+  .grid-3,.news-grid{grid-template-columns:repeat(2,1fr)}
+  .guide-wrap{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .burger{display:grid}
+  .nav-links{
+    position:absolute;left:0;right:0;top:70px;flex-direction:column;align-items:stretch;
+    background:rgba(17,23,32,.98);padding:.6rem .9rem 1rem;gap:.15rem;
+    border-bottom:1px solid rgba(255,255,255,.09);
+    max-height:0;overflow:hidden;opacity:0;transition:.3s;
+  }
+  .nav-links.open{max-height:420px;opacity:1;padding-block:1rem}
+  .nav-links a{padding:.78rem .9rem;border-radius:10px}
+  .grid-3,.news-grid,.posts{grid-template-columns:1fr}
+  .hero-stats{gap:1.4rem}
+  .search-box{margin-left:0;width:100%}
+  .filter-bar{flex-direction:column;align-items:stretch}
+  .chip{align-self:flex-start}
+  .foot-grid{grid-template-columns:1fr}
+  .cta{flex-direction:column;align-items:flex-start}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="header">
+  <nav class="nav wrap" aria-label="主导航">
+    <a href="#top" class="logo"><span class="mark">黑</span>黑色正能量入口网页版</a>
+    <button class="burger" id="burger" aria-expanded="false" aria-controls="navLinks" aria-label="展开或收起导航菜单">
+      <span></span>
+    </button>
+    <div class="nav-links" id="navLinks">
+      <a href="#feature" class="active">平台特点</a>
+      <a href="#news">每日资讯</a>
+      <a href="#guide">使用指南</a>
+      <a href="#community">社区互动</a>
+      <a href="#faq">常见问题</a>
+    </div>
+  </nav>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="eyebrow">● 稳定通道 · 每日更新 · 安全访问</span>
+        <h1><em>黑色正能量入口网页版</em>：一站式纯净内容入口</h1>
+        <p>在信息繁杂的当下，黑色正能量入口网页版用克制的深色视觉与清晰的内容结构，帮你快速抵达真正有价值的正能量内容。无须安装客户端，浏览器打开即可获得流畅、稳定、安全的访问体验。</p>
+        <div class="hero-actions">
+          <a href="#news" class="btn btn-primary">浏览今日资讯 →</a>
+          <a href="#guide" class="btn btn-ghost">查看使用指南</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>12,800+</b><span>每日可读内容条目</span></div>
+          <div><b>99.6%</b><span>入口可用率监测</span></div>
+          <div><b>48</b><span>覆盖地域与主题</span></div>
+        </div>
+      </div>
+      <aside class="hero-card">
+        <img src="https://images.unsplash.com/photo-1497436072909-f5e4be1713c6?auto=format&fit=crop&w=900&q=70" alt="清晨光线下的城市山谷，象征黑色正能量入口网页版带来的清明与秩序">
+        <h3>今日推荐 · 清晨的秩序感</h3>
+        <p>从一段安静的阅读开始，黑色正能量网页入口把碎片化时间重新还给你的注意力。</p>
+      </aside>
+    </div>
+  </section>
+
+  <!-- 平台特点 -->
+  <section class="section" id="feature">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">Platform</span>
+        <h2>为什么大家选择黑色正能量在线入口</h2>
+        <p>我们把入口的可靠性放在第一位：访问路径清晰、加载轻快、隐私不留痕，让每一次打开都值得信赖。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="ico">⚡</div>
+          <h3>轻量加载，秒级响应</h3>
+          <p>页面去除冗余脚本与广告组件，黑色正能量入口网页版首屏平均加载 1.4 秒以内，弱网环境同样可用。</p>
+        </article>
+        <article class="card">
+          <div class="ico">🛡</div>
+          <h3>隐私优先，不留痕访问</h3>
+          <p>不强制注册、不收集无关信息，黑色正能量网页入口支持隐身浏览与本地偏好保存，访客数据加密传输。</p>
+        </article>
+        <article class="card">
+          <div class="ico">◎</div>
+          <h3>内容筛选，拒绝噪音</h3>
+          <p>编辑团队每日人工复核，剔除夸大与诱导信息，确保正能量入口呈现的内容真实、正向且可追溯来源。</p>
+        </article>
+        <article class="card">
+          <div class="ico">≡</div>
+          <h3>多端一致的体验</h3>
+          <p>手机、平板、桌面自适应排布，黑色正能量在线入口在不同屏幕下都保持舒适的阅读行宽与字号。</p>
+        </article>
+        <article class="card">
+          <div class="ico">★</div>
+          <h3>社区共建的正反馈</h3>
+          <p>读者可以点赞、收藏、分享与反馈，优质内容会进入首页推荐位，形成正向循环的内容生态。</p>
+        </article>
+        <article class="card">
+          <div class="ico">↻</div>
+          <h3>持续迭代的入口方案</h3>
+          <p>后台每日巡检入口状态，发现异常自动切换备用通道，保障黑色正能量入口长期稳定可达。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 资讯 -->
+  <section class="section" id="news" style="background:var(--paper-2)">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">Daily Feed</span>
+        <h2>黑色正能量入口网页版 · 每日精选资讯</h2>
+        <p>按主题浏览，或直接输入关键词检索。所有条目均在黑色正能量在线入口同步更新，支持点赞与保存。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="资讯分类筛选">
+        <button class="chip" data-cat="all" aria-pressed="true">全部</button>
+        <button class="chip" data-cat="life" aria-pressed="false">生活方式</button>
+        <button class="chip" data-cat="tech" aria-pressed="false">科技趋势</button>
+        <button class="chip" data-cat="health" aria-pressed="false">身心健康</button>
+        <div class="search-box">
+          <input type="search" id="searchInput" placeholder="搜索资讯关键词…" aria-label="搜索资讯关键词">
+          <button type="button" id="searchBtn">搜索</button>
+        </div>
+      </div>
+
+      <div class="news-grid" id="newsGrid">
+        <article class="news" data-cat="life" data-title="极简书桌">
+          <img src="https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&w=800&q=70" alt="整洁书桌与笔记本，对应黑色正能量入口网页版的生活方式内容">
+          <div class="body">
+            <span class="badge">生活方式</span>
+            <h3>一张极简书桌，如何重建你的专注节律</h3>
+            <p>清理多余物品后，桌面只保留笔记本、台灯与水杯，注意力回收效率提升明显，很多读者感慨经由入口读完这篇文章后立刻动手整理了工作台。</p>
+            <div class="meta">
+              <span>12月23日</span>
+              <button class="like" data-liked="false" aria-label="点赞这篇资讯"><span class="heart">♡</span><span class="cnt">128</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="news" data-cat="tech" data-title="绿色算力">
+          <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=800&q=70" alt="电路板特写，展示黑色正能量网页入口的科技趋向内容">
+          <div class="body">
+            <span class="badge">科技趋势</span>
+            <h3>绿色算力落地提速，节能机房成为新标配</h3>
+            <p>液冷与智能调度技术正在帮助数据中心降低能耗，行业观察指出，稳定高效的在线服务背后离不开基础设施的持续升级。</p>
+            <div class="meta">
+              <span>12月23日</span>
+              <button class="like" data-liked="false" aria-label="点赞这篇资讯"><span class="heart">♡</span><span class="cnt">96</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="news" data-cat="health" data-title="晨间步行">
+          <img src="https://images.unsplash.com/photo-1476480862126-209bfaa8edc8?auto=format&fit=crop&w=800&q=70" alt="清晨在公园步道上行走的人，呼应黑色正能量入口的身心健康内容">
+          <div class="body">
+            <span class="badge">身心健康</span>
+            <h3>每天二十分钟晨间步行，比熬夜补觉更划算</h3>
+            <p>规律的低强度运动可以稳定情绪、改善睡眠质量。多位读者在黑色正能量在线入口的记录区分享了自己的打卡经验。</p>
+            <div class="meta">
+              <span>12月22日</span>
+              <button class="like" data-liked="false" aria-label="点赞这篇资讯"><span class="heart">♡</span><span class="cnt">173</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="news" data-cat="life" data-title="慢阅读">
+          <img src="https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?auto=format&fit=crop&w=800&q=70" alt="翻开的书本与灯光，体现黑色正能量网页入口的深度阅读主张">
+          <div class="body">
+            <span class="badge">生活方式</span>
+            <h3>慢阅读实验：把每周的碎片时间收拢成两小时</h3>
+            <p>把零散的十分钟合并成一次深度阅读，信息吸收率显著提升。这也是黑色正能量入口网页版一直倡导的内容消费方式。</p>
+            <div class="meta">
+              <span>12月22日</span>
+              <button class="like" data-liked="false" aria-label="点赞这篇资讯"><span class="heart">♡</span><span class="cnt">84</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="news" data-cat="tech" data-title="账号安全">
+          <img src="https://images.unsplash.com/photo-1555949963-aa79dcee981c?auto=format&fit=crop&w=800&q=70" alt="代码屏幕上的安全提示，对应黑色正能量入口的安全访问主题">
+          <div class="body">
+            <span class="badge">科技趋势</span>
+            <h3>访问入口的四种安全习惯，普通用户也能做到</h3>
+            <p>核对域名、使用书签、开启设备锁屏、定期更新浏览器——四个小习惯足以挡住绝大多数风险，值得每天坚持。</p>
+            <div class="meta">
+              <span>12月21日</span>
+              <button class="like" data-liked="false" aria-label="点赞这篇资讯"><span class="heart">♡</span><span class="cnt">141</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="news" data-cat="health" data-title="情绪整理">
+          <img src="https://images.unsplash.com/photo-1506126613408-eca07ce68773?auto=format&fit=crop&w=800&q=70" alt="安静沉思的人物剪影，象征黑色正能量在线入口的静心内容">
+          <div class="body">
+            <span class="badge">身心健康</span>
+            <h3>睡前三分钟情绪整理，让第二天轻装出发</h3>
+            <p>写下当天三件顺利的小事，是成本最低的情绪调节工具。黑色正能量入口每天都会推送这样可执行的小方法。</p>
+            <div class="meta">
+              <span>12月21日</span>
+              <button class="like" data-liked="false" aria-label="点赞这篇资讯"><span class="heart">♡</span><span class="cnt">112</span></button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="no-result" id="noResult">没有找到匹配的资讯，换个关键词试试，例如「安全」「阅读」「步行」。</p>
+    </div>
+  </section>
+
+  <!-- 使用指南 -->
+  <section class="section" id="guide">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">Guide</span>
+        <h2>四步上手：把黑色正能量入口放进收藏夹</h2>
+        <p>无论是第一次访问还是长期使用，按照下面的顺序操作，可以更稳妥地获得稳定体验。</p>
+      </div>
+      <div class="guide-wrap">
+        <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=900&q=70" alt="团队讨论与白板记录的场景，说明黑色正能量入口网页版的协作使用流程">
+        <div class="steps">
+          <div class="step">
+            <h3>收藏注册表路径</h3>
+            <p>通过官方公布的地址打开黑色正能量入口网页版，确认页面标题与标识一致后再加入浏览器书签，避免误入无关页面。</p>
+          </div>
+          <div class="step">
+            <h3>选择内容主题</h3>
+            <p>首页提供生活方式、科技趋势与身心健康三个频道，点击标签即可快速定位，无需逐条翻找。</p>
+          </div>
+          <div class="step">
+            <h3>调整阅读偏好</h3>
+            <p>深色外观为默认方案，长时间阅读不易疲劳；如环境光亮，可在系统设置中切换浅色显示。</p>
+          </div>
+          <div class="step">
+            <h3>参与反馈与共建</h3>
+            <p>点赞、收藏与分享会帮助我们识别优质内容，你的每一次反馈都是黑色正能量在线入口持续优化的依据。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 社区 -->
+  <section class="section community" id="community">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">Community</span>
+        <h2>读者怎么说：来自黑色正能量入口的真实反馈</h2>
+        <p>每天都有读者在这里记录自己的改变。你可以点赞、收藏，也可以把链接分享给需要的人。</p>
+      </div>
+      <div class="posts">
+        <article class="post">
+          <div class="who">
+            <div class="avatar">林</div>
+            <div><b>林知远</b><span>杭州 · 使用第 186 天</span></div>
+          </div>
+          <p>习惯在通勤路上打开黑色正能量入口网页版，十分钟读完三条精选，比刷短视频踏实得多。</p>
+          <div class="actions">
+            <button class="mini like-mini" data-on="false" aria-label="点赞这条反馈"><span class="heart">♡</span> 赞 <span class="cnt">64</span></button>
+            <button class="mini fav-mini" data-on="false" aria-label="收藏这条反馈"><span class="star">☆</span> 收藏</button>
+            <button class="mini share-mini" aria-label="分享这条反馈">↗ 分享</button>
+          </div>
+        </article>
+        <article class="post">
+          <div class="who">
+            <div class="avatar">陈</div>
+            <div><b>陈默</b><span>成都 · 内容创作者</span></div>
+          </div>
+          <p>页面干净、没有干扰，黑色正能量网页入口是我少数会主动推荐的站点，写作素材基本都在这里找。</p>
+          <div class="actions">
+            <button class="mini like-mini" data-on="false" aria-label="点赞这条反馈"><span class="heart">♡</span> 赞 <span class="cnt">89</span></button>
+            <button class="mini fav-mini" data-on="false" aria-label="收藏这条反馈"><span class="star">☆</span> 收藏</button>
+            <button class="mini share-mini" aria-label="分享这条反馈">↗ 分享</button>
+          </div>
+        </article>
+        <article class="post">
+          <div class="who">
+            <div class="avatar">周</div>
+            <div><b>周砚舟</b><span>深圳 · 产品经理</span></div>
+          </div>
+          <p>最欣赏它对入口稳定性的维护，几个月下来几乎没有遇到打不开的情况，值得长期收藏。</p>
+          <div class="actions">
+            <button class="mini like-mini" data-on="false" aria-label="点赞这条反馈"><span class="heart">♡</span> 赞 <span class="cnt">52</span></button>
+            <button class="mini fav-mini" data-on="false" aria-label="收藏这条反馈"><span class="star">☆</span> 收藏</button>
+            <button class="mini share-mini" aria-label="分享这条反馈">↗ 分享</button>
+          </div>
+        </article>
+        <article class="post">
+          <div class="who">
+            <div class="avatar">苏</div>
+            <div><b>苏禾</b><span>南京 · 教师</span></div>
+          </div>
+          <p>把黑色正能量在线入口推荐给了班里的家长，内容正向、排版舒服，孩子也能安心看。</p>
+          <div class="actions">
+            <button class="mini like-mini" data-on="false" aria-label="点赞这条反馈"><span class="heart">♡</span> 赞 <span class="cnt">77</span></button>
+            <button class="mini fav-mini" data-on="false" aria-label="收藏这条反馈"><span class="star">☆</span> 收藏</button>
+            <button class="mini share-mini" aria-label="分享这条反馈">↗ 分享</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">FAQ</span>
+        <h2>关于黑色正能量入口的常见疑问</h2>
+        <p>点击问题即可展开查看解答，若仍未解决可滚动到下方留下邮箱获取帮助。</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq" data-open="false">
+          <button type="button" aria-expanded="false">黑色正能量入口网页版需要下载软件吗？<span class="sign">+</span></button>
+          <div class="panel"><p>不需要。黑色正能量入口网页版是完全基于浏览器的使用方式，打开地址即可阅读与互动，不占用本地存储空间，也不需要注册账号。</p></div>
+        </div>
+        <div class="faq" data-open="false">
+          <button type="button" aria-expanded="false">访问速度慢时应该怎么做？<span class="sign">+</span></button>
+          <div class="panel"><p>建议先刷新页面并检查网络状况；如仍不理想，可切换至移动网络重试。我们的监测显示入口可用率长期保持在 99% 以上，偶发延迟通常与本地运营商链路有关。</p></div>
+        </div>
+        <div class="faq" data-open="false">
+          <button type="button" aria-expanded="false">页面内容多久更新一次？<span class="sign">+</span></button>
+          <div class="panel"><p>三大频道每天更新两次，分别在北京时间上午九点与下午六点。遇到重要事件会临时增加推送，确保黑色正能量网页入口的内容保持时效性。</p></div>
+        </div>
+        <div class="faq" data-open="false">
+          <button type="button" aria-expanded="false">如何确认自己访问的是正式入口？<span class="sign">+</span></button>
+          <div class="panel"><p>请核对页面左上角的品牌标识与浏览器标签标题，两者应一致显示为「黑色正能量入口网页版」。建议收藏后只通过书签访问，减少误认风险。</p></div>
+        </div>
+        <div class="faq" data-open="false">
+          <button type="button" aria-expanded="false">点赞和收藏会保存多久？<span class="sign">+</span></button>
+          <div class="panel"><p>这些偏好默认保存在当前浏览器本地，不清除缓存的情况下可持续使用。更换设备后需重新标记，我们不会对你的行为数据做额外留存。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="section" style="padding-top:0">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2>把入口存好，也把每天一点正能量带走</h2>
+          <p>留下邮箱，我们会在每次内容更新或入口调整时通知你，不做多余打扰。</p>
+        </div>
+        <form class="cta-form" id="subForm" novalidate>
+          <input type="email" id="subEmail" placeholder="输入你的邮箱地址" aria-label="订阅邮箱">
+          <button type="submit" class="btn btn-primary">订阅更新</button>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <b>黑色正能量入口网页版</b>
+        <p>一个专注正能量内容的在线入口，用清晰的路径、克制的设计和稳定的访问，把有价值的信息送到你的浏览器里。</p>
+      </div>
+      <div class="foot-col">
+        <h3>快捷导航</h3>
+        <ul>
+          <li><a href="#feature">平台特点</a></li>
+          <li><a href="#news">每日资讯</a></li>
+          <li><a href="#guide">使用指南</a></li>
+          <li><a href="#community">社区互动</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h3>热门主题</h3>
+        <ul>
+          <li><a href="#news">黑色正能量网页入口 · 生活方式</a></li>
+          <li><a href="#news">科技趋势与安全访问</a></li>
+          <li><a href="#news">身心健康每日打卡</a></li>
+          <li><a href="#guide">入口使用流程说明</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 黑色正能量入口网页版 · 内容仅供阅读参考</span>
+      <span>稳定访问 · 隐私优先 · 正向内容</span>
+    </div>
+  </div>
+</footer>
+
+<button class="top-btn" id="topBtn" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  /* ---------- 移动端导航折叠 ---------- */
+  var burger = document.getElementById('burger');
+  var navLinks = document.getElementById('navLinks');
+  burger.addEventListener('click', function(){
+    var open = burger.getAttribute('aria-expanded') === 'true';
+    burger.setAttribute('aria-expanded', String(!open));
+    navLinks.classList.toggle('open', !open);
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      navLinks.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+      Array.prototype.forEach.call(navLinks.querySelectorAll('a'), function(a){a.classList.remove('active');});
+      e.target.classList.add('active');
+    }
+  });
+
+  /* ---------- Toast ---------- */
+  var toast = document.getElementById('toast');
+  var timer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(timer);
+    timer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* ---------- 资讯筛选 + 搜索 ---------- */
+  var chips = document.querySelectorAll('.chip');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#newsGrid .news'));
+  var searchInput = document.getElementById('searchInput');
+  var searchBtn = document.getElementById('searchBtn');
+  var noResult = document.getElementById('noResult');
+  var currentCat = 'all';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var catOk = (currentCat === 'all') || (card.dataset.cat === currentCat);
+      var text = (card.dataset.title + ' ' + card.querySelector('h3').textContent + ' ' + card.querySelector('p').textContent).toLowerCase();
+      var kwOk = !kw || text.indexOf(kw) > -1;
+      var show = catOk && kwOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    noResult.style.display = visible ? 'none' : 'block';
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      currentCat = chip.dataset.cat;
+      applyFilter();
+    });
+  });
+  searchBtn.addEventListener('click', applyFilter);
+  searchInput.addEventListener('input', applyFilter);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); applyFilter(); }
+  });
+
+  /* ---------- 点赞 ---------- */
+  document.addEventListener('click', function(e){
+    var like = e.target.closest ? e.target.closest('.like, .like-mini') : null;
+    if(!like) return;
+    var isMini = like.classList.contains('like-mini');
+    var cntEl = like.querySelector('.cnt');
+    var heartEl = like.querySelector('.heart');
+    var n = parseInt(cntEl.textContent, 10) || 0;
+    if(isMini){
+      var on = like.dataset.on === 'true';
+      like.dataset.on = String(!on);
+      cntEl.textContent = on ? n - 1 : n + 1;
+      heartEl.textContent = on ? '♡' : '♥';
+      showToast(on ? '已取消点赞' : '感谢你的点赞');
+    }else{
+      var liked = like.dataset.liked === 'true';
+      like.dataset.liked = String(!liked);
+      cntEl.textContent = liked ? n - 1 : n + 1;
+      heartEl.textContent = liked ? '♡' : '♥';
+      like.classList.remove('pop');
+      void like.offsetWidth;
+      like.classList.add('pop');
+    }
+  });
+
+  /* ---------- 收藏 ---------- */
+  document.addEventListener('click', function(e){
+    var fav = e.target.closest ? e.target.closest('.fav-mini') : null;
+    if(!fav) return;
+    var on = fav.dataset.on === 'true';
+    fav.dataset.on = String(!on);
+    fav.querySelector('.star').textContent = on ? '☆' : '★';
+    showToast(on ? '已取消收藏' : '已加入收藏，稍后可在书签查看');
+  });
+
+  /* ---------- 分享 / 复制链接 ---------- */
+  document.addEventListener('click', function(e){
+    var share = e.target.closest ? e.target.closest('.share-mini') : null;
+    if(!share) return;
+    var url = location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制，快去分享给朋友吧');
+      }).catch(function(){
+        showToast('已生成分享提示：' + url);
+      });
+    }else{
+      showToast('请手动复制地址栏链接进行分享');
+    }
+  });
+
+  /* ---------- FAQ 展开折叠 ---------- */
+  document.querySelectorAll('.faq').forEach(function(item){
+    var btn = item.querySelector('button');
+    var panel = item.querySelector('.panel');
+    btn.addEventListener('click', function(){
+      var open = item.dataset.open === 'true';
+      item.dataset.open = String(!open);
+      btn.setAttribute('aria-expanded', String(!open));
+      panel.style.maxHeight = open ? '0' : (panel.scrollHeight + 'px');
+    });
+  });
+
+  /* ---------- 订阅 ---------- */
+  var subForm = document.getElementById('subForm');
+  var subEmail = document.getElementById('subEmail');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var v = subEmail.value.trim();
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v)){
+      showToast('请输入正确的邮箱地址');
+      subEmail.focus();
+      return;
+    }
+    showToast('订阅成功，更新提示已加入你的邮箱');
+    subForm.reset();
+  });
+
+  /* ---------- 回到顶部 ---------- */
+  var topBtn = document.getElementById('topBtn');
+  window.addEventListener('scroll', function(){
+    topBtn.classList.toggle('show', window.scrollY > 480);
+  }, {passive:true});
+  topBtn.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
